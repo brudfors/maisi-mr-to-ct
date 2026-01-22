@@ -1,0 +1,20 @@
+{
+    "controlnet_train": {
+        "batch_size": 1,
+        "cache_rate": 1.0,
+        "fold": 0,
+        "lr": 0.0005,
+        "n_epochs": 1000,
+        "weighted_loss_label": [],
+        "weighted_loss": 1
+    },
+    "controlnet_infer": {
+        "num_inference_steps": 10,
+        "autoencoder_sliding_window_infer_size": [
+            64,
+            64,
+            64
+        ],
+        "autoencoder_sliding_window_infer_overlap": 0.4
+    }
+}

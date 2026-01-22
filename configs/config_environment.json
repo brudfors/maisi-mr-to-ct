@@ -1,0 +1,12 @@
+{
+    "model_dir": "./models/",
+    "output_dir": "./outputs",
+    "tfevent_path": "./outputs/tfevent",
+    "trained_autoencoder_path": "./models/autoencoder_v1.pt",
+    "trained_diffusion_path": "./models/diff_unet_3d_rflow-ct.pt",
+    "existing_ckpt_filepath": null,
+    "exp_name": "controlnet_mr2ct",
+    "data_base_dir": "./data/training",
+    "json_data_list": "./data/training/datalist.json",
+    "trained_controlnet_path": "./models/controlnet_mr2ct_current.pt"
+}

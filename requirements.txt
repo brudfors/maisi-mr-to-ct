@@ -1,0 +1,19 @@
+# MR-to-CT Image Translation Dependencies
+# Install with: pip install -r requirements.txt
+
+# PyTorch (adjust for your CUDA version if needed)
+# See https://pytorch.org/get-started/locally/ for other versions
+--extra-index-url https://download.pytorch.org/whl/cu121
+torch
+torchvision
+
+# Core dependencies
+monai-weekly          # Latest MONAI with diffusion support
+nibabel               # NIfTI file handling
+einops                # Tensor operations for attention layers
+matplotlib            # Visualization
+huggingface_hub       # Model downloads
+scikit-image          # Image processing utilities
+
+# Optional
+tensorboard           # Training monitoring
